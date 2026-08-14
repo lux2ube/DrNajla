@@ -1,0 +1,6 @@
+{
+  "name": "Prof. Dr. Najla Al-Sonboli | أ.د. نجلاء السنبلي",
+  "description": "الموقع الرسمي الفاخر للأستاذة الدكتورة نجلاء السنبلي - أستاذة طب الأطفال ورئيسة قسم الأطفال بمستشفى السبعين، بطلة الصحة العالمية من منظمة الصحة العالمية ومدرسة ليفربول للطب الاستوائي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
